@@ -374,3 +374,21 @@ footer a {
     padding: 17px 10px;
   }
 }
+
+
+/* Payment account details */
+.payment-details {
+  margin-top: 20px; padding: 18px; text-align: left;
+  background: linear-gradient(145deg, #102a26, #101326);
+  border: 1px solid #1e9f8c; border-radius: 13px;
+}
+.payment-details h3 { margin: 0 0 12px; color: #28ddc4; font-size: 18px; }
+#paymentMethodName { margin: 0 0 12px; color: #ddd; font-weight: bold; }
+.account-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.account-row div, .account-owner { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.account-row small, .account-owner small { color: #aaa; font-size: 12px; }
+.account-row strong, .account-owner strong { color: #fff; font-size: 17px; overflow-wrap: anywhere; }
+.account-owner { margin-top: 14px; }
+.copy-button { flex: 0 0 auto; padding: 10px 16px; color: #00110e; background: #20d9bd; border-radius: 8px; }
+.copy-button:disabled { opacity: .45; }
+.payment-note { color: #c4c4c4; font-size: 12px; line-height: 1.6; margin: 14px 0 0; }
